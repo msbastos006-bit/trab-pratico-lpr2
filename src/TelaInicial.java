@@ -28,19 +28,25 @@ public class TelaInicial extends JFrame {
                 "#   # ## ## #   #\n" +
                 "##### # # # #   #\n" +
                 "#   # #   # #   #\n" +
-                "#   # #   #  ### ";
+                "#   # #   #  ### \n";
 
         JTextArea titulo = new JTextArea(logo);
         titulo.setEditable(false);
         titulo.setOpaque(false);
         titulo.setFocusable(false);
-        titulo.setForeground(Color.white);
-        titulo.setFont(new Font(Font.MONOSPACED, Font.BOLD, 28));
-        titulo.setAlignmentX(Component.CENTER_ALIGNMENT);
+        titulo.setHighlighter(null);
+        titulo.setForeground(new Color(235, 245, 255));
+        titulo.setFont(new Font(Font.MONOSPACED, Font.BOLD, 30));
+        titulo.setMargin(new Insets(0, 0, 0, 0));
+
+        // O FlowLayout mantém a logo centralizada horizontalmente.
+        JPanel painelLogo = new JPanel(new FlowLayout(FlowLayout.CENTER, 0, 0));
+        painelLogo.setOpaque(false);
+        painelLogo.add(titulo);
 
         painel.add(Box.createVerticalGlue());
-        painel.add(titulo);
-        painel.add(Box.createVerticalStrut(25));
+        painel.add(painelLogo);
+        painel.add(Box.createVerticalStrut(30));
 
         // Botões
         JButton novoJogo = criarBotao("NOVO JOGO");

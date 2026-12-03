@@ -13,13 +13,6 @@ VS Code e Java nativo
 Basta clonar/baixar o respositório e abrí-lo em uma IDE ou editor de texto de sua preferência. Recomenda-se utilizar o VS Code para o projeto, pois o repositório já
 possui a configuração necessária para execução.
 
-## Ideias Futuras
- - Um meteoro colorido que inverta o controle da nave
- - Conquistas simples:
-     - chegar na pontuação 100
-     - 
- - 
-
 ## Autores
 
 - Arthur Mauro
@@ -30,4 +23,4 @@ possui a configuração necessária para execução.
 
 Em progresso
 
-Data da ultima atualização: 26/11/2026
+Data da ultima atualização: 03/12/2026

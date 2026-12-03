@@ -20,7 +20,6 @@ public class FramePrincipal extends JFrame{
         setResizable(false);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        // setIconImage(new ImageIcon(getClass().getResource("/icons/ghost.png")).getImage());
 
         painelNavinha = new PainelNavinha();
         add(painelNavinha);
